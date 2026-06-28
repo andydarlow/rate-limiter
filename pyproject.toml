@@ -1,0 +1,26 @@
+[project]
+name = "rate-limiter"
+version = "0.1.0"
+description = "A modular, IP-based sliding-window rate limiter."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Andy Darlow", email = "darlowandy@gmail.com" }]
+license = { text = "MIT" }
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/andydarlow/rate-limiter"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["rate_limiter"]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
